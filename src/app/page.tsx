@@ -53,9 +53,9 @@ export default async function HomePage() {
                 <span className="block whitespace-nowrap"><span className="word-clip"><span className="animate-word-reveal delay-300">A</span></span>{" "}<span className="word-clip"><span className="animate-word-reveal delay-400">closer</span></span>{" "}<span className="word-clip"><span className="animate-word-reveal delay-500 text-[#203a2b]/45">look</span></span></span>
                 <span className="block whitespace-nowrap"><span className="word-clip"><span className="animate-word-reveal delay-600 text-[#203a2b]/45">at</span></span>{" "}<span className="word-clip"><span className="animate-word-reveal delay-700">Rebecca's</span></span></span>
                 <span className="block whitespace-nowrap"><span className="word-clip"><span className="animate-word-reveal delay-800">Collection</span></span></span>
-                <span className="block whitespace-nowrap"><span className="word-clip"><span className="animate-word-reveal delay-900"> </span></span><span className="ml-3 inline-block h-[0.68em] w-[0.68em] translate-y-[0.06em] overflow-hidden rounded-full bg-[#dce5d8] align-middle shadow-[0_12px_35px_rgba(32,58,43,0.12)] sm:ml-5">
+                <span className="ml-3 inline-block h-[0.68em] w-[0.68em] translate-y-[0.06em] overflow-hidden rounded-full bg-[#dce5d8] align-middle shadow-[0_12px_35px_rgba(32,58,43,0.12)] sm:ml-5">
                   {heroImage ? <img src={heroImage.imageUrl} alt="" className="h-full w-full object-cover" /> : <span className="flex h-full w-full items-center justify-center"><AppIcon name="product" size={30} /></span>}
-                </span></span>
+                </span>
               </h1>
               <div className="animate-fade-up delay-600 mt-8 flex flex-col gap-5 sm:mt-12 sm:flex-row sm:items-center sm:gap-8 lg:mt-[68px] lg:gap-12">
                 <Link href={"/products/" + featured.slug} className="inline-flex h-14 w-full items-center justify-center gap-5 rounded-md bg-[#203a2b] px-8 text-base font-medium tracking-[-0.03em] text-white transition hover:-translate-y-0.5 hover:bg-[#31563e] sm:h-16 sm:w-[240px] sm:text-lg lg:h-[72px] lg:w-[290px]">
