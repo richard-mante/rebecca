@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from "@capacitor/cli";
 
-const adminUrl = process.env.REBECCA_ADMIN_URL;
-const adminHost = adminUrl ? new URL(adminUrl).hostname : undefined;
+const adminUrl = process.env.REBECCA_ADMIN_URL || "https://rebecca.catpad.shop/admin";
+const adminHost = new URL(adminUrl).hostname;
 
 const config: CapacitorConfig = {
   appId: "com.rebecca.seller",
@@ -11,7 +11,7 @@ const config: CapacitorConfig = {
   server: {
     // Keep the live admin website inside the app WebView so its HTTP-only
     // session cookie survives app restarts instead of opening an external browser.
-    allowNavigation: adminHost ? [adminHost] : [],
+    allowNavigation: [adminHost],
   },
   android: {
     allowMixedContent: false,
