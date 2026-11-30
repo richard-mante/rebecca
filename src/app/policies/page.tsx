@@ -7,23 +7,23 @@ import { ArrowUpRight01Icon, WhatsappIcon } from "@hugeicons/core-free-icons";
 
 export const metadata = {
   title: "Customer information & policies",
-  description: "Important information about Samary's orders, delivery, payments and customer privacy.",
+  description: "Important information about Rebecca's orders, delivery, payments and customer privacy.",
   alternates: { canonical: "/policies" },
 };
 
 export default async function PoliciesPage() {
   const settings = await getStoreSettings();
-  const contactUrl = createSellerWhatsAppUrl("Hello Samary's, I have a question about your customer policies.", settings.sellerWhatsAppNumber);
+  const contactUrl = createSellerWhatsAppUrl("Hello Rebecca's, I have a question about your customer policies.", settings.sellerWhatsAppNumber);
 
   return <main className="min-h-screen bg-[#f8f7f2]">
     <header className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
-      <Link href="/" className="font-serif text-2xl tracking-tight text-[#203a2b]">Samary&apos;s<span className="text-[#829a7b]">.</span></Link>
+      <Link href="/" className="font-serif text-2xl tracking-tight text-[#203a2b]">Rebecca&apos;s<span className="text-[#829a7b]">.</span></Link>
       <Link href="/" aria-label="Back to home" className="inline-flex items-center gap-1.5 text-sm font-medium text-[#66836c] hover:text-[#244b36]"><AppIcon name="back" size={17} /><span className="hidden sm:inline">Home</span></Link>
     </header>
     <section className="mx-auto max-w-4xl px-6 pb-24 pt-10 lg:px-10 lg:pt-16">
       <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#789173]">Customer information</p>
       <h1 className="mt-4 font-serif text-5xl tracking-[-0.055em] text-[#203a2b] sm:text-6xl">Clear information before you order.</h1>
-      <p className="mt-5 max-w-2xl text-sm leading-7 text-[#758078]">These notes explain how the current Samary&apos;s website handles order requests and customer information. The seller should confirm and publish any additional business-specific terms before accepting live orders.</p>
+      <p className="mt-5 max-w-2xl text-sm leading-7 text-[#758078]">These notes explain how the current Rebecca&apos;s website handles order requests and customer information. The seller should confirm and publish any additional business-specific terms before accepting live orders.</p>
 
       <div className="mt-12 space-y-10">
         <section className="border-t border-[#dfe5dc] pt-6">
