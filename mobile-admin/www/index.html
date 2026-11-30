@@ -50,7 +50,7 @@
         const validTarget = (() => {
           try {
             const url = new URL(target);
-            return url.protocol === "https:" && /\\/admin\\/?$/i.test(url.pathname);
+            return url.protocol === "https:" && (url.pathname === "/admin" || url.pathname === "/admin/");
           } catch {
             return false;
           }
