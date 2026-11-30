@@ -17,7 +17,7 @@ Rebecca implementation changes are merged into `main`, which is the Vercel produ
 
 ## Deployment
 
-The production domain is [Rebecca.catpad.shop](https://Rebecca.catpad.shop).
+Set `NEXT_PUBLIC_APP_URL` to the storefront's actual production URL before deployment.
 
 **Before deploying, follow the complete [Deployment Checklist](docs/DEPLOYMENT_CHECKLIST.md).** It covers Neon database setup and migrations, Vercel environment variables and domain/DNS, seller-admin provisioning, Paystack API keys and webhook configuration, storefront setup, launch approvals and post-deployment checks.
 
