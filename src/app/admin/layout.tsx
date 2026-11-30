@@ -11,7 +11,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
       <aside className="border-b border-[#e4e8e1] bg-white px-5 py-5 lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:border-b-0 lg:border-r lg:px-6 lg:py-7">
         <div className="lg:block">
           <div>
-            <Link href="/" className="font-serif text-[26px] tracking-[-0.04em] text-[#203a2b]">Samary&apos;s<span className="text-[#829a7b]">.</span></Link>
+            <Link href="/" className="font-serif text-[26px] tracking-[-0.04em] text-[#203a2b]">Rebecca&apos;s<span className="text-[#829a7b]">.</span></Link>
             <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.19em] text-[#9aa49a]">Seller workspace</p>
           </div>
         </div>
