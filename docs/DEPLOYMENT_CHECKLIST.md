@@ -79,7 +79,7 @@ Sign in to the seller dashboard and complete the following:
 
 - [ ] Add the approved product name, descriptions, price in GHS, stock policy and visibility.
 - [ ] Upload approved product images from the seller dashboard. Images are resized and compressed in the browser, then stored as Base64 data in PostgreSQL. No external image-storage credentials are required.
-- [ ] Confirm the seller WhatsApp number is correct: **+233 559 448 932**.
+- [ ] Enter and verify Rebecca's own seller WhatsApp number in Settings before enabling customer enquiries or orders.
 - [ ] Confirm delivery areas, delivery fees, delivery instructions and customer support arrangements.
 - [ ] Review the storefront on mobile and desktop, including product details, basket, checkout, WhatsApp order handoff, order tracking, help/FAQ and customer policy pages, plus the seller dashboard.
 - [ ] In Seller dashboard → Settings, review and publish accurate WhatsApp contact, delivery, privacy and returns/refund information. Have the seller approve the final wording and any legal terms before launch.
