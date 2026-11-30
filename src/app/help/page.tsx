@@ -5,13 +5,13 @@ import { AppIcon } from "@/components/ui/app-icon";
 
 export const metadata = {
   title: "Help & frequently asked questions",
-  description: "Find answers about ordering, payment, delivery and tracking a Samary's order.",
+  description: "Find answers about ordering, payment, delivery and tracking a Rebecca's order.",
   alternates: { canonical: "/help" },
 };
 
 export default async function HelpPage() {
   const settings = await getStoreSettings();
-  const contactUrl = createSellerWhatsAppUrl("Hello Samary's, I need help with an order or product enquiry.", settings.sellerWhatsAppNumber);
+  const contactUrl = createSellerWhatsAppUrl("Hello Rebecca's, I need help with an order or product enquiry.", settings.sellerWhatsAppNumber);
   const faqs = [
     {
       question: "How do I place an order?",
@@ -60,11 +60,11 @@ export default async function HelpPage() {
 
   return <main className="min-h-screen bg-[#f8f7f2]">
     <header className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
-      <Link href="/" className="font-serif text-2xl tracking-tight text-[#203a2b]">Samary&apos;s<span className="text-[#829a7b]">.</span></Link>
+      <Link href="/" className="font-serif text-2xl tracking-tight text-[#203a2b]">Rebecca&apos;s<span className="text-[#829a7b]">.</span></Link>
       <Link href="/" aria-label="Back to home" className="inline-flex items-center gap-1.5 text-sm font-medium text-[#66836c] hover:text-[#244b36]"><AppIcon name="back" size={17} /><span className="hidden sm:inline">Home</span></Link>
     </header>
     <section className="mx-auto max-w-4xl px-6 pb-24 pt-10 lg:px-10 lg:pt-16">
-      <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#789173]"><span className="inline-flex items-center gap-2"><AppIcon name="support" size={15} />Customer care · Samary&apos;s</span></p>
+      <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#789173]"><span className="inline-flex items-center gap-2"><AppIcon name="support" size={15} />Customer care · Rebecca&apos;s</span></p>
       <h1 className="mt-4 font-serif text-5xl tracking-[-0.055em] text-[#203a2b] sm:text-6xl">A little help, when you need it.</h1>
       <p className="mt-5 max-w-2xl text-sm leading-7 text-[#758078]">Find practical answers about checkout, payment, delivery and order updates. If something is still unclear, speak directly with the seller.</p>
       <div className="mt-8 flex flex-wrap gap-3">
