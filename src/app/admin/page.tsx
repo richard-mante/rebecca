@@ -53,7 +53,7 @@ export default async function AdminOverviewPage() {
         <div className="absolute -right-2 -top-14 h-56 w-56 rounded-full border border-white/10" />
         <div className="relative flex flex-wrap items-end justify-between gap-6">
           <div>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.23em] text-[#b3c5ac]">Seller workspace · Samary&apos;s</p>
+            <p className="text-[10px] font-semibold uppercase tracking-[0.23em] text-[#b3c5ac]">Seller workspace · Rebecca&apos;s</p>
             <h1 className="mt-4 font-serif text-4xl tracking-[-0.04em] sm:text-5xl">A clearer view of your store.</h1>
             <p className="mt-3 max-w-lg text-sm leading-7 text-[#c2cec0]">Your orders, products and customer activity, gathered in one place.</p>
           </div>
