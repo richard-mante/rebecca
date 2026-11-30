@@ -1,0 +1,21 @@
+{
+  "name": "rebecca-admin-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Capacitor shell for Rebecca's seller admin",
+  "scripts": {
+    "configure": "node scripts/configure-admin-url.mjs",
+    "sync": "npm run configure && cap sync",
+    "sync:android": "npm run configure && cap sync android",
+    "add:android": "npm run configure && cap add android",
+    "run:android": "npm run configure && cap run android",
+    "open:android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
