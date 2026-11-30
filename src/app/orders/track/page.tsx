@@ -4,7 +4,7 @@ import { AppIcon } from "@/components/ui/app-icon";
 
 export const metadata = {
   title: "Track your order",
-  description: "Look up the latest status of your Rebecca's order.",
+  description: "Look up the latest status of your Rebecca order.",
   alternates: { canonical: "/orders/track" },
 };
 

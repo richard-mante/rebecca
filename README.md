@@ -1,4 +1,4 @@
-# Rebecca's
+# Rebecca
 
 A premium, mobile-first product commerce application with a public storefront and a protected seller dashboard.
 

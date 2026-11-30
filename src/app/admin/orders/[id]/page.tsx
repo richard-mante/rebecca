@@ -118,7 +118,7 @@ export default async function AdminOrderDetailPage({ params }: { params: Promise
           <p className="mt-2 text-sm leading-6 text-[#758078]">Move this order through its next valid step. Every change is recorded in the admin audit log.</p>
           <div className="mt-6"><OrderStatusForm orderId={order.id} status={order.status} paymentStatus={order.paymentStatus} /></div>
         </section>
-        <a href={"https://wa.me/" + normalizePhoneNumber(order.customer.phone) + "?text=" + encodeURIComponent("Hello " + order.customer.fullName + ", regarding your Rebecca's order " + order.reference + ".")} target="_blank" rel="noreferrer" className="flex items-center justify-between rounded-2xl border border-[#dce5d8] bg-[#f1f5ef] p-5 text-sm font-semibold text-[#315b3b] transition hover:bg-[#e8efe5]"><span className="inline-flex items-center gap-2"><HugeiconsIcon icon={WhatsappIcon} size={18} />Contact customer on WhatsApp</span><HugeiconsIcon icon={ArrowUpRight01Icon} size={16} /></a>
+        <a href={"https://wa.me/" + normalizePhoneNumber(order.customer.phone) + "?text=" + encodeURIComponent("Hello " + order.customer.fullName + ", regarding your Rebecca order " + order.reference + ".")} target="_blank" rel="noreferrer" className="flex items-center justify-between rounded-2xl border border-[#dce5d8] bg-[#f1f5ef] p-5 text-sm font-semibold text-[#315b3b] transition hover:bg-[#e8efe5]"><span className="inline-flex items-center gap-2"><HugeiconsIcon icon={WhatsappIcon} size={18} />Contact customer on WhatsApp</span><HugeiconsIcon icon={ArrowUpRight01Icon} size={16} /></a>
       </aside>
     </div>
   </div>;

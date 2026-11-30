@@ -2,7 +2,7 @@
 
 ## Production domain
 
-The current production domain for Rebecca's is:
+The current production domain for Rebecca is:
 
 `https://your-domain.example`
 

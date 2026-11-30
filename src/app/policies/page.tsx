@@ -7,13 +7,13 @@ import { ArrowUpRight01Icon, WhatsappIcon } from "@hugeicons/core-free-icons";
 
 export const metadata = {
   title: "Customer information & policies",
-  description: "Important information about Rebecca's orders, delivery, payments and customer privacy.",
+  description: "Important information about Rebecca orders, delivery, payments and customer privacy.",
   alternates: { canonical: "/policies" },
 };
 
 export default async function PoliciesPage() {
   const settings = await getStoreSettings();
-  const contactUrl = createSellerWhatsAppUrl("Hello Rebecca's, I have a question about your customer policies.", settings.sellerWhatsAppNumber);
+  const contactUrl = createSellerWhatsAppUrl("Hello Rebecca, I have a question about your customer policies.", settings.sellerWhatsAppNumber);
 
   return <main className="min-h-screen bg-[#f8f7f2]">
     <header className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">

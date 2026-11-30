@@ -135,7 +135,7 @@ export async function createWhatsAppOrder(_previous: CreateOrderState, formData:
       "- " + line.product.name + " × " + line.quantity + " — " + formatGhsFromPesewas(line.lineTotalMinor)
     ).join("\n");
     const message = [
-      "Hello Rebecca's, I would like to place this order request.",
+      "Hello Rebecca, I would like to place this order request.",
       "Order reference: " + reference,
       "",
       "Items:",

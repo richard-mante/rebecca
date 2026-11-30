@@ -5,13 +5,13 @@ import { AppIcon } from "@/components/ui/app-icon";
 
 export const metadata = {
   title: "Help & frequently asked questions",
-  description: "Find answers about ordering, payment, delivery and tracking a Rebecca's order.",
+  description: "Find answers about ordering, payment, delivery and tracking a Rebecca order.",
   alternates: { canonical: "/help" },
 };
 
 export default async function HelpPage() {
   const settings = await getStoreSettings();
-  const contactUrl = createSellerWhatsAppUrl("Hello Rebecca's, I need help with an order or product enquiry.", settings.sellerWhatsAppNumber);
+  const contactUrl = createSellerWhatsAppUrl("Hello Rebecca, I need help with an order or product enquiry.", settings.sellerWhatsAppNumber);
   const faqs = [
     {
       question: "How do I place an order?",

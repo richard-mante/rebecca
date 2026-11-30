@@ -30,7 +30,7 @@ export default async function HomePage() {
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_26%,rgba(203,218,193,0.68),transparent_42%),linear-gradient(135deg,#f7f6f0_0%,#eef1e8_100%)]" />
       <header className="animate-fade-in relative z-30 mx-auto flex max-w-[1600px] items-center justify-between px-5 py-5 sm:px-8 lg:px-10">
         <Link href="/" className="animate-slide-left delay-200 font-display text-[27px] font-medium tracking-[-0.06em] text-[#203a2b] sm:text-3xl">
-          Rebecca's<span className="text-[#789173]">.</span>
+          Rebecca<span className="text-[#789173]">.</span>
         </Link>
         <nav className="animate-fade-in delay-400 hidden items-center gap-7 text-sm font-medium text-[#405849] lg:flex xl:gap-10">
           <Link href="/#about" className="transition hover:text-[#829a7b]">About</Link>
@@ -51,7 +51,7 @@ export default async function HomePage() {
 
               <h1 className="font-display text-[clamp(3.1rem,8vw,9.6rem)] font-normal leading-[0.88] tracking-[-0.075em] text-[#203a2b]">
                 <span className="block whitespace-nowrap"><span className="word-clip"><span className="animate-word-reveal delay-300">A</span></span>{" "}<span className="word-clip"><span className="animate-word-reveal delay-400">closer</span></span>{" "}<span className="word-clip"><span className="animate-word-reveal delay-500 text-[#203a2b]/45">look</span></span></span>
-                <span className="block whitespace-nowrap"><span className="word-clip"><span className="animate-word-reveal delay-600 text-[#203a2b]/45">at</span></span>{" "}<span className="word-clip"><span className="animate-word-reveal delay-700">Rebecca's</span></span></span>
+                <span className="block whitespace-nowrap"><span className="word-clip"><span className="animate-word-reveal delay-600 text-[#203a2b]/45">at</span></span>{" "}<span className="word-clip"><span className="animate-word-reveal delay-700">Rebecca</span></span></span>
                 <span className="block whitespace-nowrap"><span className="word-clip"><span className="animate-word-reveal delay-800">Collection</span></span></span>
                 <span className="ml-3 inline-block h-[0.68em] w-[0.68em] translate-y-[0.06em] overflow-hidden rounded-full bg-[#dce5d8] align-middle shadow-[0_12px_35px_rgba(32,58,43,0.12)] sm:ml-5">
                   {heroImage ? <img src={heroImage.imageUrl} alt="" className="h-full w-full object-cover" /> : <span className="flex h-full w-full items-center justify-center"><AppIcon name="product" size={30} /></span>}
@@ -128,7 +128,7 @@ export default async function HomePage() {
         </>
       ) : (
         <section className="relative z-10 mx-auto flex min-h-[68vh] max-w-3xl flex-col items-center justify-center px-5 py-24 text-center">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#789173]">Rebecca's</p>
+          <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#789173]">Rebecca</p>
           <h1 className="mt-4 font-display text-4xl tracking-[-0.055em] sm:text-6xl">We’re getting things ready.</h1>
           <p className="mt-4 max-w-md text-sm leading-7 text-[#758078]">Our product details will be available here soon.</p>
           <Link href="/help" className="mt-8 inline-flex h-12 items-center gap-3 rounded-md bg-[#203a2b] px-6 text-sm font-medium text-white">Contact us <AppIcon name="external" size={16} /></Link>
@@ -141,7 +141,7 @@ export default async function HomePage() {
         <div className="relative mx-auto max-w-[1600px] px-5 pb-7 pt-16 sm:px-8 sm:pt-20 lg:px-10 lg:pt-24">
           <div className="grid gap-12 border-b border-white/15 pb-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_0.8fr_0.8fr_1fr] lg:gap-10 lg:pb-20">
             <div className="max-w-sm">
-              <Link href="/" className="font-display text-4xl tracking-[-0.075em] sm:text-5xl">Rebecca's<span className="text-[#a9bd9e]">.</span></Link>
+              <Link href="/" className="font-display text-4xl tracking-[-0.075em] sm:text-5xl">Rebecca<span className="text-[#a9bd9e]">.</span></Link>
               <p className="mt-5 max-w-[310px] text-sm leading-7 text-white/60">
                 A place to explore our collection, learn about our products and get help whenever you need it.
               </p>
@@ -153,7 +153,7 @@ export default async function HomePage() {
             <div>
               <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#a9bd9e]">Explore</p>
               <ul className="mt-5 space-y-4 text-sm text-white/70">
-                <li><Link href="/#about" className="transition hover:text-white">About Rebecca's</Link></li>
+                <li><Link href="/#about" className="transition hover:text-white">About Rebecca</Link></li>
                 <li><Link href="/#products" className="transition hover:text-white">Product catalogue</Link></li>
                 <li><Link href="/help" className="transition hover:text-white">Help & FAQs</Link></li>
               </ul>
@@ -181,7 +181,7 @@ export default async function HomePage() {
           </div>
 
           <div className="flex flex-col gap-4 pt-6 text-[11px] text-white/45 sm:flex-row sm:items-center sm:justify-between">
-            <p>© {new Date().getFullYear()} Rebecca's. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Rebecca. All rights reserved.</p>
             <div className="flex flex-wrap gap-x-6 gap-y-2">
               <Link href="/policies" className="transition hover:text-white/80">Privacy & returns</Link>
               <Link href="/help" className="transition hover:text-white/80">Customer support</Link>

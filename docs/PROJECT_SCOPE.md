@@ -1,7 +1,7 @@
-# Rebecca's — V1 Project Scope
+# Rebecca — V1 Project Scope
 
 ## Product vision
-Build a polished, trustworthy, mobile-first commerce experience for Rebecca's, with a public storefront and a protected seller administration dashboard.
+Build a polished, trustworthy, mobile-first commerce experience for Rebecca, with a public storefront and a protected seller administration dashboard.
 
 The application supports two order paths:
 1. Online payment through Paystack.

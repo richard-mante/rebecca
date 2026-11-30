@@ -20,7 +20,7 @@ export default async function CheckoutPage() {
     stockQuantity: products.stockQuantity,
   }).from(products).where(eq(products.isActive, true)).orderBy(asc(products.name)) : [];
   const sellerContactUrl = createSellerWhatsAppUrl(
-    "Hello Rebecca's, I would like to enquire about product availability and when ordering will open.",
+    "Hello Rebecca, I would like to enquire about product availability and when ordering will open.",
     settings.sellerWhatsAppNumber,
   );
 

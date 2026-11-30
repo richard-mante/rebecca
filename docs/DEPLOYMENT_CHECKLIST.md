@@ -1,12 +1,12 @@
-# Rebecca's deployment checklist
+# Rebecca deployment checklist
 
 Use this checklist to deploy the app at **https://your-domain.example**. Keep live ordering disabled until the product, delivery and regulatory details are approved.
 
 ## 1. Prepare the services
 
 - [ ] Create a [Neon](https://neon.tech/) PostgreSQL project and copy its connection string. Use the pooled connection string for the app.
-- [ ] Make sure you have access to the Rebecca's [Vercel](https://vercel.com/) project and the DNS settings for `<your-domain>`.
-- [ ] Sign in to the Rebecca's [Paystack Dashboard](https://dashboard.paystack.com/). Complete any business verification Paystack requires before live transactions.
+- [ ] Make sure you have access to the Rebecca [Vercel](https://vercel.com/) project and the DNS settings for `<your-domain>`.
+- [ ] Sign in to the Rebecca [Paystack Dashboard](https://dashboard.paystack.com/). Complete any business verification Paystack requires before live transactions.
 
 ## 2. Prepare and migrate the database
 
@@ -79,7 +79,7 @@ Sign in to the seller dashboard and complete the following:
 
 - [ ] Add the approved product name, descriptions, price in GHS, stock policy and visibility.
 - [ ] Upload approved product images from the seller dashboard. Images are resized and compressed in the browser, then stored as Base64 data in PostgreSQL. No external image-storage credentials are required.
-- [ ] Enter and verify Rebecca's own seller WhatsApp number in Settings before enabling customer enquiries or orders.
+- [ ] Enter and verify Rebecca own seller WhatsApp number in Settings before enabling customer enquiries or orders.
 - [ ] Confirm delivery areas, delivery fees, delivery instructions and customer support arrangements.
 - [ ] Review the storefront on mobile and desktop, including product details, basket, checkout, WhatsApp order handoff, order tracking, help/FAQ and customer policy pages, plus the seller dashboard.
 - [ ] In Seller dashboard → Settings, review and publish accurate WhatsApp contact, delivery, privacy and returns/refund information. Have the seller approve the final wording and any legal terms before launch.

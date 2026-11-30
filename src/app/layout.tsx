@@ -8,10 +8,10 @@ const siteUrl = process.env.NEXT_PUBLIC_APP_URL || "https://rebecca.catpad.shop"
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Rebecca's",
-    template: "%s | Rebecca's",
+    default: "Rebecca",
+    template: "%s | Rebecca",
   },
-  description: "Discover Rebecca's product information and ordering options.",
+  description: "Discover Rebecca product information and ordering options.",
 };
 
 export default function RootLayout({

@@ -29,7 +29,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const images = await db.select().from(productImages)
     .where(eq(productImages.productId, product.id))
     .orderBy(asc(productImages.sortOrder), asc(productImages.createdAt));
-  const message = "Hello Rebecca's, I would like to enquire about " + product.name + ".";
+  const message = "Hello Rebecca, I would like to enquire about " + product.name + ".";
   const settings = await getStoreSettings();
   const whatsappUrl = createSellerWhatsAppUrl(message, settings.sellerWhatsAppNumber);
 
