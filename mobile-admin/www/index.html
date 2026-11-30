@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f2f4ee" />
+    <title>Rebecca Admin</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px; background: #f2f4ee; color: #203a2b; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      main { width: min(100%, 380px); text-align: center; }
+      .brand { font: 34px Georgia, serif; letter-spacing: -.06em; }
+      .brand span { color: #829a7b; }
+      .symbol { width: 76px; height: 76px; display: grid; place-items: center; margin: 34px auto 24px; border-radius: 24px; background: #e0e8dc; color: #496b4e; font-size: 30px; }
+      h1 { margin: 0; font: 30px Georgia, serif; letter-spacing: -.04em; }
+      p { margin: 12px 0 0; color: #77847a; font-size: 14px; line-height: 1.7; }
+      button { margin-top: 26px; border: 0; border-radius: 999px; padding: 14px 25px; background: #203a2b; color: white; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+      .hint { margin-top: 18px; font-size: 11px; color: #9aa49a; }
+      [hidden] { display: none !important; }
+    </style>
+    <script src="./admin-config.js"></script>
+  </head>
+  <body>
+    <main>
+      <div class="brand">Rebecca<span>.</span></div>
+      <section id="offline" hidden>
+        <div class="symbol" aria-hidden="true">⌁</div>
+        <h1>You're offline</h1>
+        <p>Rebecca Admin needs an internet connection to load your store workspace. Connect to the internet and try again.</p>
+        <button id="retry" type="button">Try again</button>
+        <p class="hint">Your saved sign-in session will be used when you reconnect.</p>
+      </section>
+      <section id="starting">
+        <div class="symbol" aria-hidden="true">✦</div>
+        <h1>Opening your workspace</h1>
+        <p>Taking you to Rebecca Admin…</p>
+      </section>
+      <section id="setup" hidden>
+        <div class="symbol" aria-hidden="true">!</div>
+        <h1>Admin address needed</h1>
+        <p>Set REBECCA_ADMIN_URL to your live website address ending in /admin, then sync the mobile app again.</p>
+      </section>
+    </main>
+    <script>
+      (() => {
+        const offline = document.getElementById("offline");
+        const starting = document.getElementById("starting");
+        const setup = document.getElementById("setup");
+        const target = window.REBECCA_ADMIN_URL;
+        const validTarget = typeof target === "string" && /^https:\/\//i.test(target) && /\/admin\/?$/i.test(new URL(target).pathname);
+        const openAdmin = () => {
+          if (!navigator.onLine) {
+            starting.hidden = true;
+            offline.hidden = false;
+            setup.hidden = true;
+            return;
+          }
+          if (!validTarget) {
+            starting.hidden = true;
+            setup.hidden = false;
+            offline.hidden = true;
+            return;
+          }
+          window.location.replace(target);
+        };
+        document.getElementById("retry").addEventListener("click", openAdmin);
+        window.addEventListener("online", openAdmin);
+        window.addEventListener("offline", () => {
+          starting.hidden = true;
+          offline.hidden = false;
+          setup.hidden = true;
+        });
+        openAdmin();
+      })();
+    </script>
+  </body>
+</html>
