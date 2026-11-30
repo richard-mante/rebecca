@@ -1,6 +1,6 @@
 # Rebecca's deployment checklist
 
-Use this checklist to deploy the app at **https://<your-production-domain>**. Keep live ordering disabled until the product, delivery and regulatory details are approved.
+Use this checklist to deploy the app at **https://your-domain.example**. Keep live ordering disabled until the product, delivery and regulatory details are approved.
 
 ## 1. Prepare the services
 
@@ -35,14 +35,14 @@ Do not skip migrations. The repository currently contains the schema but no gene
 |---|---|
 | `DATABASE_URL` | Neon PostgreSQL connection string |
 | `SESSION_SECRET` | A random secret of at least 32 characters |
-| `NEXT_PUBLIC_APP_URL` | `https://<your-production-domain>` |
+| `NEXT_PUBLIC_APP_URL` | `https://your-domain.example` |
 | `PAYSTACK_SECRET_KEY` | Paystack **test** secret key initially |
 | `ORDERS_ENABLED` | `false` until all launch approvals are complete |
 
 Generate a session secret locally with `openssl rand -base64 48`. Keep it private. `PAYSTACK_PUBLIC_KEY` is reserved for a future client-side integration and is not required for the current hosted-checkout flow. Never put a Paystack secret key in a `NEXT_PUBLIC_*` variable or commit it to Git.
 
 - [ ] Deploy the latest `main` branch from Vercel.
-- [ ] Add `<your-production-domain>` under Vercel Project → Settings → Domains.
+- [ ] Add `your-domain.example` under Vercel Project → Settings → Domains.
 - [ ] Add the exact DNS record(s) Vercel displays at the DNS provider managing `<your-domain>`. Wait for Vercel to verify the domain and HTTPS certificate.
 
 ## 4. Create the seller login
@@ -55,7 +55,7 @@ ADMIN_EMAIL="your-admin-email" ADMIN_PASSWORD="a-long-unique-password" npm run a
 
 Use a strong password of at least 12 characters. This command creates the admin record or updates the password for that email. Do not add `ADMIN_PASSWORD` to Vercel. Then sign in at:
 
-`https://<your-production-domain>/admin/login`
+`https://your-domain.example/admin/login`
 
 After her first sign-in, open **Settings → Change administrator password** and replace the initial password with a private one.
 
@@ -65,7 +65,7 @@ In the Paystack Dashboard:
 
 1. Open the API keys/settings area and copy the **Test Secret Key** into Vercel's `PAYSTACK_SECRET_KEY` for the first deployment.
 2. Open the Webhooks settings and register this exact endpoint:
-   `https://<your-production-domain>/api/payments/paystack/webhook`
+   `https://your-domain.example/api/payments/paystack/webhook`
 3. Save the webhook and confirm the endpoint is registered. Do not share or commit the secret key.
 4. Redeploy in Vercel after changing environment variables.
 
@@ -84,7 +84,7 @@ Sign in to the seller dashboard and complete the following:
 - [ ] Review the storefront on mobile and desktop, including product details, basket, checkout, WhatsApp order handoff, order tracking, help/FAQ and customer policy pages, plus the seller dashboard.
 - [ ] In Seller dashboard → Settings, review and publish accurate WhatsApp contact, delivery, privacy and returns/refund information. Have the seller approve the final wording and any legal terms before launch.
 
-Customers can look up an order at `https://<your-production-domain>/orders/track` using the order reference and the same phone number supplied at checkout. The lookup does not expose delivery address, email or other private customer details.
+Customers can look up an order at `https://your-domain.example/orders/track` using the order reference and the same phone number supplied at checkout. The lookup does not expose delivery address, email or other private customer details.
 
 The product's final price has not yet been confirmed. Do not invent a price or publish unverified ingredients, certifications, treatment outcomes or cure claims.
 
@@ -100,7 +100,7 @@ Before accepting real customer orders, the seller must confirm the product ident
 
 ## 8. After deployment
 
-- [ ] Confirm `https://<your-production-domain>` loads over HTTPS.
+- [ ] Confirm `https://your-domain.example` loads over HTTPS.
 - [ ] Sign in to `/admin/login` and confirm product/settings/order pages work.
 - [ ] Place and reconcile a Paystack test order before enabling live mode, including checking that finite stock is reserved during checkout, released after failed/expired checkout and decremented after verified payment.
 - [ ] Confirm WhatsApp-assisted orders are received by the seller and remain unpaid until payment is recorded by the seller.
