@@ -5,7 +5,7 @@ import { db } from "@/db";
 import { siteSettings } from "@/db/schema";
 import { normalizePhoneNumber } from "@/lib/phone";
 
-const DEFAULT_SELLER_WHATSAPP = "233559448932";
+const DEFAULT_SELLER_WHATSAPP = "";
 const DEFAULT_DELIVERY_POLICY = "Delivery coverage, availability, fees and timing are confirmed directly by the seller. The product subtotal shown during checkout does not automatically include a delivery fee. Please confirm the complete amount and delivery arrangement before proceeding.";
 const DEFAULT_RETURNS_POLICY = "Contact the seller before returning an item or expecting a refund so the applicable terms for your order can be confirmed. This website does not automatically initiate Paystack refunds. The seller must review and process any approved refund through the relevant payment provider.";
 const DEFAULT_PRIVACY_POLICY = "When you place an order request, the website may collect your name, phone number, email address if supplied, delivery address and instructions, selected products and order reference. This information is used to create and manage your order, coordinate delivery and respond to support requests. Online payments are handled through Paystack; this website stores payment references and verification status rather than asking you to enter card PINs or security codes here. Order and customer details are available to the seller through the protected administration dashboard for order handling and record keeping. Contact the seller if you need to ask about your information or request a correction.";
