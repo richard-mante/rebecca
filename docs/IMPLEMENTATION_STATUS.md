@@ -4,7 +4,7 @@ This document tracks implemented application capabilities. It is not a build or 
 
 ## Working agreement
 
-- Samary implementation work is merged into `main`.
+- Rebecca implementation work is merged into `main`.
 - End-to-end tests are outside the current implementation scope.
 - Do not run application builds; the project owner will run and confirm builds personally.
 
