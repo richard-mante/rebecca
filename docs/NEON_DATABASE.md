@@ -1,6 +1,6 @@
 # Neon PostgreSQL configuration
 
-Samary uses Neon PostgreSQL through Drizzle ORM and postgres-js.
+Rebecca uses Neon PostgreSQL through Drizzle ORM and postgres-js.
 
 ## Connection string
 
