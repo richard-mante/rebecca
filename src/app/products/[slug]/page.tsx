@@ -29,14 +29,14 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const images = await db.select().from(productImages)
     .where(eq(productImages.productId, product.id))
     .orderBy(asc(productImages.sortOrder), asc(productImages.createdAt));
-  const message = "Hello Samary's, I would like to enquire about " + product.name + ".";
+  const message = "Hello Rebecca's, I would like to enquire about " + product.name + ".";
   const settings = await getStoreSettings();
   const whatsappUrl = createSellerWhatsAppUrl(message, settings.sellerWhatsAppNumber);
 
   return (
     <main className="min-h-screen bg-[#f8f7f2]">
       <header className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
-        <Link href="/" className="font-serif text-2xl tracking-tight text-[#203a2b]">Samary&apos;s<span className="text-[#829a7b]">.</span></Link>
+        <Link href="/" className="font-serif text-2xl tracking-tight text-[#203a2b]">Rebecca&apos;s<span className="text-[#829a7b]">.</span></Link>
         <div className="flex items-center gap-3">{settings.orderingEnabled && <CartIndicator />}<Link href="/" aria-label="Back to products" className="inline-flex items-center gap-1.5 text-xs font-medium text-[#68766c] hover:text-[#244b36]"><AppIcon name="back" size={17} /><span className="hidden sm:inline">Products</span></Link></div>
       </header>
 
@@ -73,7 +73,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       </section>
       <footer className="border-t border-[#e3e8df] bg-[#fffefa]">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-6 text-xs text-[#849087] sm:px-8">
-          <Link href="/" className="font-serif text-lg text-[#203a2b]">Samary&apos;s<span className="text-[#829a7b]">.</span></Link>
+          <Link href="/" className="font-serif text-lg text-[#203a2b]">Rebecca&apos;s<span className="text-[#829a7b]">.</span></Link>
           <span>{product.name}</span>
         </div>
       </footer>
