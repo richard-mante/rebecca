@@ -44,6 +44,23 @@ Never commit `.env.local`, database credentials, session secrets or Paystack sec
 - [Roadmap](docs/ROADMAP.md)
 - [Paystack setup](docs/PAYSTACK_SETUP.md)
 
+## Seller mobile app
+
+A Capacitor Android shell for the seller admin is available in [mobile-admin](mobile-admin/README.md). It launches the live `/admin` route, uses the existing website session cookie, and shows a branded offline screen when the device has no connection.
+
+The production admin URL must be configured before syncing/building the app:
+
+```bash
+cd mobile-admin
+npm install
+export REBECCA_ADMIN_URL="https://your-live-domain.example/admin"
+npm run configure
+npm run add:android
+npm run run:android
+```
+
+The native Android project is generated locally by Capacitor. See the mobile-admin README for Android Studio and APK instructions.
+
 ## Launch safeguards
 
 Customer ordering remains disabled by default with `ORDERS_ENABLED=false`. Enable it only after pricing, product information, delivery terms and applicable Ghana FDA/regulatory and advertising requirements have been verified. Never publish unsubstantiated medical treatment or cure claims.
