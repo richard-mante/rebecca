@@ -21,7 +21,7 @@ export function StoreSettingsForm({
   return <form action={action} className="mt-6 space-y-6">
     <div>
       <label htmlFor="sellerWhatsAppNumber" className="mb-2 block text-sm font-medium text-[#304236]">Seller WhatsApp number</label>
-      <input id="sellerWhatsAppNumber" name="sellerWhatsAppNumber" type="tel" defaultValue={sellerWhatsAppNumber} required minLength={7} maxLength={32} placeholder="+233 55 944 8932" className={inputClass}/>
+      <input id="sellerWhatsAppNumber" name="sellerWhatsAppNumber" type="tel" defaultValue={sellerWhatsAppNumber} required minLength={7} maxLength={32} placeholder="Enter seller WhatsApp number" className={inputClass}/>
       <p className="mt-2 text-xs leading-5 text-[#849087]">Use an international number or a Ghanaian 10-digit number. Customer enquiry and order links use this contact.</p>
     </div>
     <div>
