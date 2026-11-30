@@ -1,10 +1,6 @@
 import { writeFile } from "node:fs/promises";
 
-const raw = process.env.REBECCA_ADMIN_URL?.trim();
-if (!raw) {
-  console.error("Missing REBECCA_ADMIN_URL. Set it to your production admin URL, e.g. https://your-domain.example/admin");
-  process.exit(1);
-}
+const raw = process.env.REBECCA_ADMIN_URL?.trim() || "https://rebecca.catpad.shop/admin";
 
 let url;
 try {
@@ -18,7 +14,7 @@ if (url.protocol !== "https:") {
   console.error("REBECCA_ADMIN_URL must use HTTPS.");
   process.exit(1);
 }
-if (!/\/admin\/?$/i.test(url.pathname)) {
+if (url.pathname !== "/admin" && url.pathname !== "/admin/") {
   console.error("REBECCA_ADMIN_URL must end with /admin.");
   process.exit(1);
 }
