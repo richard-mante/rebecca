@@ -57,7 +57,7 @@ Use a strong password of at least 12 characters. This command creates the admin 
 
 `https://your-domain.example/admin/login`
 
-After her first sign-in, open **Settings → Change administrator password** and replace the initial password with a private one.
+After the first sign-in, open **Settings → Change administrator password** and replace the initial password with a private one.
 
 ## 5. Configure Paystack
 
