@@ -47,7 +47,7 @@
         const starting = document.getElementById("starting");
         const setup = document.getElementById("setup");
         const target = window.REBECCA_ADMIN_URL;
-        const validTarget = typeof target === "string" && /^https:\/\//i.test(target) && /\/admin\/?$/i.test(new URL(target).pathname);
+        const validTarget = (() => {\n          try {\n            const url = new URL(target);\n            return url.protocol === "https:" && /\\/admin\\/?$/i.test(url.pathname);\n          } catch {\n            return false;\n          }\n        })();
         const openAdmin = () => {
           if (!navigator.onLine) {
             starting.hidden = true;
