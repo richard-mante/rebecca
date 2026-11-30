@@ -2,12 +2,14 @@ import Link from "next/link";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { Logout01Icon, Store01Icon } from "@hugeicons/core-free-icons";
 import { AdminNavigation } from "@/features/administration/admin-navigation";
+import { AdminOfflineNotice } from "@/features/administration/admin-offline-notice";
 
 export const metadata = { title: "Seller workspace", robots: { index: false, follow: false } };
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen bg-[#f5f6f2] lg:grid lg:grid-cols-[248px_1fr]">
+      <AdminOfflineNotice />
       <aside className="border-b border-[#e4e8e1] bg-white px-5 py-5 lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:border-b-0 lg:border-r lg:px-6 lg:py-7">
         <div className="lg:block">
           <div>
